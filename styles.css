@@ -39,8 +39,27 @@ body {
     height: 65px;
     background-color: #49321f;
     border-radius: 50%;
+    position: relative;
+    overflow: hidden;
+}
+.mole-btn {
+    border: none;
+    background: none;
+    padding: 0;
+    cursor: pointer;
 }
 
+
+.mole {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    cursor: pointer;
+}
 /* Bottom controls */
 #res {
     position: absolute;
@@ -57,11 +76,37 @@ body {
 
 /* Timer */
 #timer {
-    width: 300px;
+    width: 150px;
     height: 90px;
     border-radius: 3%;
     background-color: black;
+    color:white;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size:65px;
 }
+#timer.game-over {
+    font-size: 35px;
+    text-align: center;
+    color:greenyellow;
+}
+#score{
+    width: 150px;
+    height: 90px;
+    border-radius: 3%;
+    background-color: black;
+    color:yellow;
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    font-size:65px;
+}
+
+.hole.active {
+    background-color: green;
+}
+
 
 /* Start button */
 #start-btn {
@@ -82,3 +127,17 @@ body {
     color: aliceblue;
     font-size: x-large;
 }
+#start-act {
+    height: 90px;
+    width: 90px;
+    border-radius: 50%;
+    background-color: darkred;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: not-allowed;
+    color: dimgray;
+    font-size: x-large;
+}
+
